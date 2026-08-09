@@ -1,0 +1,16 @@
+*{
+    background-color: blue;
+}
+nav {
+    text-decoration-color: white;
+}
+p{
+    text-align: center;
+    background-color: aqua;
+}
+body{
+    text-align: justify;
+}
+input{
+    text-align: right;
+}
